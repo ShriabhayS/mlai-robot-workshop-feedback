@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop Feedback · MLAI X Abhay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #fafafa; --fg: #111; --muted: #5c5c5c; --accent: #0d9488; --border: #e5e5e5; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; font-family: Inter, system-ui, sans-serif;
+      background: var(--bg); color: var(--fg); padding: 32px 20px 48px;
+    }
+    .wrap { max-width: 520px; margin: 0 auto; }
+    .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+    h1 { font-size: 1.75rem; font-weight: 600; line-height: 1.2; margin: 12px 0 8px; }
+    .lede { color: var(--muted); font-size: 0.95rem; line-height: 1.5; margin-bottom: 28px; }
+    label { display: block; font-size: 0.88rem; font-weight: 500; margin-bottom: 6px; }
+    .field { margin-bottom: 20px; }
+    input[type="text"], input[type="email"], textarea, select {
+      width: 100%; padding: 10px 12px; border: 1px solid var(--border); border-radius: 6px;
+      font: inherit; font-size: 0.9rem; background: #fff;
+    }
+    textarea { min-height: 88px; resize: vertical; }
+    .stars { display: flex; gap: 8px; flex-wrap: wrap; }
+    .stars label {
+      display: flex; align-items: center; gap: 6px; font-weight: 400; cursor: pointer;
+      padding: 8px 12px; border: 1px solid var(--border); border-radius: 6px; background: #fff;
+    }
+    .stars input { margin: 0; }
+    button {
+      width: 100%; padding: 12px; background: var(--accent); color: #fff; border: none;
+      border-radius: 6px; font: inherit; font-size: 0.95rem; font-weight: 600; cursor: pointer;
+    }
+    button:hover { background: #0f766e; }
+    .thanks { display: none; text-align: center; padding: 48px 0; }
+    .thanks h2 { font-size: 1.4rem; }
+    .thanks p { color: var(--muted); }
+    .hint { font-size: 0.78rem; color: var(--muted); margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="form-view">
+      <div class="eyebrow">MLAI X Abhay</div>
+      <h1>Build Your First Robot — feedback</h1>
+      <p class="lede">2 minutes. Honest answers help us make the next workshop better. Name is optional.</p>
+
+      <form action="https://formsubmit.co/shriabhay10@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Build Your First Robot — Workshop Feedback">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://shriabhays.github.io/mlai-robot-workshop-feedback/?submitted=true">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+        <div class="field">
+          <label>Overall, how was the workshop?</label>
+          <div class="stars">
+            <label><input type="radio" name="Overall rating" value="5" required> 5 — Excellent</label>
+            <label><input type="radio" name="Overall rating" value="4"> 4</label>
+            <label><input type="radio" name="Overall rating" value="3"> 3</label>
+            <label><input type="radio" name="Overall rating" value="2"> 2</label>
+            <label><input type="radio" name="Overall rating" value="1"> 1 — Poor</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="valuable">What was most valuable?</label>
+          <textarea id="valuable" name="Most valuable" placeholder="e.g. building the car, mentors, coding block, expansion pack…"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="improve">What would you improve?</label>
+          <textarea id="improve" name="Would improve" placeholder="Pace, kit instructions, software setup, venue, anything…"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="pace">How was the pace?</label>
+          <select id="pace" name="Pace" required>
+            <option value="">Choose one</option>
+            <option>Too fast</option>
+            <option>About right</option>
+            <option>Too slow</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="expansion">Which expansion did you do (if any)?</label>
+          <select id="expansion" name="Expansion">
+            <option value="">Choose one</option>
+            <option>Robot arm (QD007)</option>
+            <option>ESP-CAM (QD002)</option>
+            <option>Base car only</option>
+            <option>Didn't finish expansion</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Would you recommend this workshop to a friend?</label>
+          <div class="stars">
+            <label><input type="radio" name="Recommend" value="Yes" required> Yes</label>
+            <label><input type="radio" name="Recommend" value="Maybe"> Maybe</label>
+            <label><input type="radio" name="Recommend" value="No"> No</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="followup">Interested in a follow-up workshop (vision, ROS, custom projects)?</label>
+          <select id="followup" name="Follow-up interest">
+            <option value="">Choose one</option>
+            <option>Yes — tell me more</option>
+            <option>Maybe</option>
+            <option>Not right now</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="comments">Anything else?</label>
+          <textarea id="comments" name="Other comments"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="name">Name (optional)</label>
+          <input type="text" id="name" name="Name" placeholder="So we can follow up if needed">
+        </div>
+
+        <button type="submit">Send feedback</button>
+        <p class="hint">You'll see a quick confirmation page after submitting.</p>
+      </form>
+    </div>
+
+    <div id="thanks-view" class="thanks">
+      <h2>Thank you</h2>
+      <p>Your feedback helps us build better workshops. Keep tinkering with that robot.</p>
+    </div>
+  </div>
+  <script>
+    if (window.location.search.includes('submitted=true')) {
+      document.getElementById('form-view').style.display = 'none';
+      document.getElementById('thanks-view').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
